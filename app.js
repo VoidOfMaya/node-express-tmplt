@@ -1,4 +1,5 @@
 //tools
+require('dotenv').config();
 const express = require('express');
 const{body, validationResult} =  require('express-validator');
 const path = require('node:path');
