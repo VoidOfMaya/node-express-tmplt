@@ -18,4 +18,5 @@ MVC folder structure that includes
     - routes
     - errors
     -db
+passport.js auth - pending integration
 
