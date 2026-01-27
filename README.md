@@ -23,5 +23,11 @@ MVC folder structure that includes
     - routes
     - errors
     -db
-passport.js auth - pending integration
+bcryptjs
+connect-pg-simple
+express-session
+passport
+passport-local
+
+
 
