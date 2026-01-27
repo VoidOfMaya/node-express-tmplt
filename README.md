@@ -3,6 +3,11 @@
 ### build instructions
 - in CLI: npm install
 
+- connect-pg-simple requires a session table in the database with the following schema:
+    - sid VARCHAR- NOT NULL - PRIMARY KEY
+    - sess JSON -NOT NULL
+    - expire TIMESTAMP(6) - NOT NULL
+
 
 ## included tools:
 
